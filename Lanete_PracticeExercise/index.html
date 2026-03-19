@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo1"></p> 
+    <p id="demo2"></p>
+    <p id="demo3"></p>
+
+    <script>
+        //Number 1 Item
+        var theGradesw = prompt("Enter the letter grade (A, B, C, D, F):");
+        var theGradesw=theGradesw.toUpperCase();
+        switch (theGradesw) {
+            case 'A':
+            case 'B':
+                theGradesw="Excellent";
+                break;
+            case 'C':
+                theGradesw="You passed";
+                break;
+            case 'D':
+                theGradesw="Needs improvement";
+                break;
+            case 'F':
+                theGradesw="Failed";
+                break;
+            default:
+                theGradesw="Please input a valid grade";
+        }
+
+        demo1.innerHTML=theGradesw;
+
+
+        //Number 2 item
+
+        //if counterpart of the Number 1 item
+        var theGrade = prompt("Enter the letter grade (A, B, C, D, F):");
+        var theGrade=theGrade.toUpperCase();
+
+        if (theGrade=='A' || theGrade=="B"){
+            theGrade="Excellent";
+        }
+        else if (theGrade=='C'){
+            theGrade="You passed";
+        }
+        else if (theGrade=='D'){
+            theGrade="Needs improvement";
+        }
+        else if (theGrade=='F'){
+            theGrade="Failed";
+        }
+        else {
+            theGrade="Please input a valid grade";
+        }
+        demo2.innerHTML=theGrade;
+
+
+        //Item 1 Switch counterpart
+        var withID = prompt("Are you wearing your school ID? (yes/no)");
+        var withID = withID.toLowerCase();
+
+        switch (withID){
+            case "yes":
+                withID="Welcome to the event!";
+                break;
+            case "no":
+                withID="Please show your ID.";
+                break;
+            default:
+                withID="Invalid answer";
+        }
+        demo3.innerHTML=withID;
+
+
+    </script>
+</body>
+</html>
